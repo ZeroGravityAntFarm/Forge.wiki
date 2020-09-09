@@ -4,6 +4,11 @@
 
 Eldewrito Prefab Exporter is a add-on for the Blender 3d modeling software to export blender projects into an Prefab file compatible with Eldewrito forge. 
 
+![blender-sphere](https://cdn.discordapp.com/attachments/742571130446938212/753005816889737347/unknown.png)
+
+![eldewrito-prefab](https://media.discordapp.net/attachments/742571130446938212/753008553161392138/unknown.png?width=1182&height=665)
+
+
 ## Installation
 
 Using blender go to Edit > Preferences > Add-ons then select import Add-on from file and select the EldewritoPrefabExporter.py file
