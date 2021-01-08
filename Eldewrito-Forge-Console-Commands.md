@@ -3,8 +3,11 @@ To access the console: press "F1" or "`" (otherwise, refer to your keybindings)
 The console allows the player to use a suite of commands that various aspects of the game and specifically for this post, the forge commands are as follows:
 
 Forge.Budget - Displays information about remaining objects
+
 Forge.Canvas - Delete all objects on the map
+
 Forge.CloneDepth 1.000000 - Depth at which the object will be cloned
+
 Forge.CloneMultiplier 1 - Number of consecutive times the object will be cloned
 Forge.DeleteAll - Delete all objects that are the same as the object under the crosshair
 Forge.DeletePrefab - Delete a saved prefab
