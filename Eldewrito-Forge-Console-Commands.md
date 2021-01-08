@@ -1,6 +1,6 @@
-To access the console: press "F1" or "`" (otherwise, refer to your keybindings)
+### To access the console: press "F1" or "`" (otherwise, refer to your keybindings)
 
-The console allows the player to use a suite of commands that various aspects of the game and specifically for this post, the forge commands are as follows:
+# The console allows the player to use a suite of commands that various aspects of the game and specifically for this post, the forge commands are as follows:
 
 Forge.Budget - Displays information about remaining objects
 
